@@ -2,6 +2,7 @@
 
 Entry for POIDH bounty #1578: Build the Definitive One-Page Tacit Explainer.
 
+- Live page: https://muse.ai/s/tacit-one-page-explainer-fxq75ayxjxisxjxh/hlPMRYV5bLc3Ga99sl2zgw4YafEiRTTvbvX_3TlLSOA
 - Bounty: https://poidh.xyz/base/bounty/1578
 - Source: `tacit-one-page-explainer.html`
 
